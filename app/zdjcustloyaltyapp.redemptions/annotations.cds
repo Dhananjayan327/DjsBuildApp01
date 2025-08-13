@@ -1,0 +1,1 @@
+using zdjcustloyaltyappSrv as service from '../../srv/service';
