@@ -23,7 +23,9 @@
   "devDependencies": {
     "@cap-js/cds-types": "^0.13.0",
     "@cap-js/sqlite": "^2",
-    "@sap/dev-cap-tools": "^1.31.0"
+    "@sap/dev-cap-tools": "^1.31.0",
+    "@cap-js/sqlite": "^1",
+    "@sap/cds-dk": "^6.9.0"
   },
   "scripts": {
     "start": "cds-serve",
@@ -32,7 +34,8 @@
     "cds-watch": "cds watch --open",
     "watch-zdjcustloyaltyapp.purchases": "cds watch --open zdjcustloyaltyapp.purchases/webapp/index.html?sap-ui-xx-viewCache=false",
     "watch-zdjcustloyaltyapp.customers": "cds watch --open zdjcustloyaltyapp.customers/webapp/index.html?sap-ui-xx-viewCache=false",
-    "watch-zdjcustloyaltyapp.redemptions": "cds watch --open zdjcustloyaltyapp.redemptions/webapp/index.html?sap-ui-xx-viewCache=false"
+    "watch-zdjcustloyaltyapp.redemptions": "cds watch --open zdjcustloyaltyapp.redemptions/webapp/index.html?sap-ui-xx-viewCache=false",
+    "cds-build": "npm install --include=dev && cds build --production"
   },
   "cds": {
     "requires": {
